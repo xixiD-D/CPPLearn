@@ -1,5 +1,3 @@
-cd ~/share
-cat > .gitignore << 'EOF'
 # 编译产物
 *.exe
 *.out
@@ -9,19 +7,36 @@ cat > .gitignore << 'EOF'
 *.so
 *.dll
 *.dylib
+*.lib
+*.exp
+*.d
+*.dwo
+*.gch
+*.pch
+*.gcno
+*.gcda
 
-# CMake / Makefile 构建目录
+# CMake / Makefile 构建目录与生成文件
 cmake-build-*/
 build/
 build-*/
 out/
-bin/
-lib/
+/bin/
+/lib/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CMakeLists.txt.user
+CMakeUserPresets.json
+compile_commands.json
+.cache/
 
 # IDE 配置
 .idea/
-*.iml
+.vs/
 .vscode/
+.clangd/
+*.iml
 *.swp
 *.swo
 *~
@@ -30,6 +45,7 @@ lib/
 *.dSYM/
 *.su
 *.idb
+*.ilk
 *.pdb
 
 # 依赖管理
@@ -43,8 +59,9 @@ conan.lock
 *.temp
 .DS_Store
 Thumbs.db
+Desktop.ini
 
-# 测试数据
+# 测试数据与项目特定文件
 *.csv
 *.dat
 ._*
