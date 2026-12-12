@@ -67,5 +67,8 @@ Desktop.ini
 ._*
 network/cTcpClient
 network/cTcpServer
-multiThread/test_thread_pool
+3.1-pool-components/3.1.1-thread-pool/test_thread_pool
+
+# 独立参考仓库，不纳入个人学习代码
+references/
 .obsidian/
