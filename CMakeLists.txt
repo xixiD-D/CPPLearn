@@ -14,7 +14,7 @@ include_directories(${MYSQL_INCLUDE_DIRS})
 
 add_executable(main
         main.cpp
-        multiThread/src/thread_pool_modern.cpp
+        3.1-pool-components/3.1.1-thread-pool/src/thread_pool_modern.cpp
         MYSQL/connection_pool.cpp
         network/cTcpClient.cpp
         network/cTcpServer.cpp
